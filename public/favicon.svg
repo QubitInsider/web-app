@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="45" fill="none" stroke="#00d4ff" stroke-width="3"/>
+  <circle cx="50" cy="50" r="45" fill="none" stroke="#00d4ff" stroke-width="1" stroke-dasharray="10 5" transform="rotate(90 50 50) scaleX(0.3)" style="transform:rotateX(70deg) scaleX(0.3)"/>
+  <line x1="50" y1="5" x2="50" y2="95" stroke="#7b2dff" stroke-width="1.5"/>
+  <line x1="5" y1="50" x2="95" y2="50" stroke="#ff4444" stroke-width="1.5"/>
+  <line x1="50" y1="50" x2="75" y2="28" stroke="#ff8800" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="75,28 68,35 82,35" fill="#ff8800"/>
+  <circle cx="50" cy="50" r="4" fill="#00d4ff"/>
+</svg>
